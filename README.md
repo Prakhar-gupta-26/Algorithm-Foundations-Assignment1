@@ -8,5 +8,5 @@ g++ algorithms_assignment1.cpp -o output
 ./output
 
 ## Author
-Name: Prakhar Gupta 
+Name: Prakhar Gupta ,
 Roll No : 2401730095
